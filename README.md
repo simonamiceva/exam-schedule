@@ -1,17 +1,9 @@
-# exam_schedule
+# # Распоред за испити – 233174
 
-Flutter application for exam schedule
+## Лабораториска вежба 1
 
-## Getting Started
+Flutter мобилна апликација за преглед на распоред на испити. Апликацијата овозможува едноставен и организиран преглед на поминатите и претстојните испити, нивните термини и простории.
 
-This project is a starting point for a Flutter application.
+## Screenshots
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
